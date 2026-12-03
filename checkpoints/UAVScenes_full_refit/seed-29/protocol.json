@@ -1,0 +1,148 @@
+{
+  "variant": "v2",
+  "prior_mode": "rq",
+  "fold": "8d302a23cbce5289ab5c3f0ef6a144cf2c4257eb30a2073c490a020bd67d18ab",
+  "frame_manifest_sha256": "3a46d3a1765aef4aed89be59c73c46fb9eeeacc1eed59488611b510b1623a4b5",
+  "seed": 29,
+  "max_epochs": 11,
+  "max_targets_per_flight": null,
+  "effective_batch": 8,
+  "learning_rate": 0.0002,
+  "weight_decay": 0.0001,
+  "warmup_epochs": 5,
+  "source_dropout": 0.2,
+  "trainable_parameters": 278897,
+  "checkpoint_selection": "fixed epoch count from signed holdout selection scores",
+  "implementation": {
+    "data.py": "2d3039fb97d9026acfd7ed8e65c15261269b46cd05a1da3a8f8c5797796d64ba",
+    "teacher.py": "16f9e395f8700fca3e7331faf51eb1fca59277239081caa4592a28a659777cef",
+    "model.py": "c5bf2a8d13a93ac91f2ebb626cfb5998166cba0ed2cf92efe19df160369373f4",
+    "run.py": "e5f5c20e7b3642ae40d3e121076d9368d327ca4993e1f02fa6c113c82f8963f5",
+    "design.json": "f4139f0542f443e8bdc81f01087d90729d73a04fcb6414759d51a02dcb00623e",
+    "aerostr_geo_epipolar_4090.py": "65e2a99a98daabfcaa8feb6061b03fe8e3362ad280f0c1cb9a7fd30a25440997",
+    "aerostr_v2_4090.py": "987ba57b00145f081b4cafa50e84a8290e993b7ccc1d0f724d11052ef08bd24f",
+    "aerostr_graph_geometry_4090.py": "8ec24bd0a863395bf7c950c62d4b434d0bb41b508cbb35fcb37927109bdb953c",
+    "aerostr_graph_inputs_4090.py": "69967649502fda94054488b10719b3b51c8ed0f7c168d9693ba4395c8170d852",
+    "train_aerostr_v2_4090.py": "e1b1f692bf83a4d762fcecf91384e706817993b8e2eee1e6e885df3735864f9c"
+  },
+  "scope": "UAVScenes_full_refit",
+  "rq_seal_sha256": "c071cacba77ac398ba232fe7e030b90c689e44dabcf00b8968750bf79cc63791",
+  "refit": {
+    "locked_epochs": 11,
+    "rule": "ceil(median(12 holdout validation selected epochs))",
+    "selection": "held-in flight macro AbsRel + ShapeMAE",
+    "selected_epochs": [
+      {
+        "fold": "holdout_AMtown",
+        "seed": 17,
+        "selected_epoch": 12,
+        "history_path": "StageA_Gate/training/holdout_AMtown/seed-17/history.json",
+        "history_sha256": "16a13251f109fab4717c53b5f7a0f6c3da46876ecdb7a8d02aaa5c9ad37d37c0",
+        "checkpoint_path": "StageA_Gate/training/holdout_AMtown/seed-17/best.pt",
+        "checkpoint_sha256": "449ab0c8f59eef0aa2ed3d12ad85112212fa4a50f119207b7030e3dca2cb380e"
+      },
+      {
+        "fold": "holdout_AMtown",
+        "seed": 29,
+        "selected_epoch": 12,
+        "history_path": "B1_Main_UAVScenes/training/holdout_AMtown/seed-29/history.json",
+        "history_sha256": "87b667dd86f1e8af8a567cbd60165ca43b4d709eba96d421c87f4426da3302bd",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_AMtown/seed-29/best.pt",
+        "checkpoint_sha256": "ebf75680fb1251a389070493e5c55d915213d3351edfae0c2775dc314dcdae59"
+      },
+      {
+        "fold": "holdout_AMtown",
+        "seed": 43,
+        "selected_epoch": 10,
+        "history_path": "B1_Main_UAVScenes/training/holdout_AMtown/seed-43/history.json",
+        "history_sha256": "a89fed1687fb068d154415aee69a2cde993fb700f4cab68d162fcb8b1418125e",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_AMtown/seed-43/best.pt",
+        "checkpoint_sha256": "a5c0539ca9e054d1b3721635a69497c43504f5f47e85a8fb7d5d373210904543"
+      },
+      {
+        "fold": "holdout_AMvalley",
+        "seed": 17,
+        "selected_epoch": 11,
+        "history_path": "StageA_Gate/training/holdout_AMvalley/seed-17/history.json",
+        "history_sha256": "435fd68c5cbd337f6cb4b95fc60a4bb3241efc5beee57502857d653d4799abf5",
+        "checkpoint_path": "StageA_Gate/training/holdout_AMvalley/seed-17/best.pt",
+        "checkpoint_sha256": "e9114e49fb4acf0c0a79763f4f644132771cdb04381b91f8d1e67e101cab040f"
+      },
+      {
+        "fold": "holdout_AMvalley",
+        "seed": 29,
+        "selected_epoch": 11,
+        "history_path": "B1_Main_UAVScenes/training/holdout_AMvalley/seed-29/history.json",
+        "history_sha256": "9291dd76fa327412985ce4d7adcf518378f87b3511ce9251efe70d685d5b1b74",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_AMvalley/seed-29/best.pt",
+        "checkpoint_sha256": "bbea3990e19d4e070070e6f47f84d7036437bfa518613e40613833aea6a02b24"
+      },
+      {
+        "fold": "holdout_AMvalley",
+        "seed": 43,
+        "selected_epoch": 10,
+        "history_path": "B1_Main_UAVScenes/training/holdout_AMvalley/seed-43/history.json",
+        "history_sha256": "f67267a1c4faa6d70302fc7b62361438fe4bfb9240ea9996194913caac789d5a",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_AMvalley/seed-43/best.pt",
+        "checkpoint_sha256": "698073d328fd98c589638ce0573611a3f7cc90bf4ee1c32c2df0310f11710731"
+      },
+      {
+        "fold": "holdout_HKairport",
+        "seed": 17,
+        "selected_epoch": 10,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-17/history.json",
+        "history_sha256": "55a03a77a65a34bd486deea1e731735e88e6b166b59c32769110169bfeb27712",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-17/best.pt",
+        "checkpoint_sha256": "bddc351caf2ae7fdc3187540b4a47d7ab04f06dcc3b9c923c4cdb7f17f8f001d"
+      },
+      {
+        "fold": "holdout_HKairport",
+        "seed": 29,
+        "selected_epoch": 9,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-29/history.json",
+        "history_sha256": "e3506c048236300290d84b2c0945a4a31f47c45e20201b945b0224655d163d46",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-29/best.pt",
+        "checkpoint_sha256": "155a9d89fd1587972621f785473ce9a95f0a0868a23cc7545df2e03467b837f7"
+      },
+      {
+        "fold": "holdout_HKairport",
+        "seed": 43,
+        "selected_epoch": 10,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-43/history.json",
+        "history_sha256": "e204a7b6bbb8309b62141f4604283c3a82a8dbd4c5f33fc04ef79e64c08adb0b",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKairport/seed-43/best.pt",
+        "checkpoint_sha256": "73ff5bf1fd752d372a9ff08780b61b0732191928536edf6a2d0631f7542ad874"
+      },
+      {
+        "fold": "holdout_HKisland",
+        "seed": 17,
+        "selected_epoch": 11,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-17/history.json",
+        "history_sha256": "2c876c956ea5dcd5e2abba74f3887f7439e6ad874757d107e27b9cd3cc3571dd",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-17/best.pt",
+        "checkpoint_sha256": "7331be582f09b0977797b22ffe63b34d0d50aa6e084e6fb7639c5f6e23ef226b"
+      },
+      {
+        "fold": "holdout_HKisland",
+        "seed": 29,
+        "selected_epoch": 12,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-29/history.json",
+        "history_sha256": "41fc6567b38ba88f7c5b18bd22c29d47cc81e1214c2a9d15bd76bad3b82465e4",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-29/best.pt",
+        "checkpoint_sha256": "94947aaecaf38553e42c491844d006a2f60612cefb626bfa35b0b6168754a8d0"
+      },
+      {
+        "fold": "holdout_HKisland",
+        "seed": 43,
+        "selected_epoch": 12,
+        "history_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-43/history.json",
+        "history_sha256": "ee21ca87e8d2129bf23f671ab2920c5c6c48ceb1350ff55e1cf95f332b3683da",
+        "checkpoint_path": "B1_Main_UAVScenes/training/holdout_HKisland/seed-43/best.pt",
+        "checkpoint_sha256": "55fb2e165bd70ecb89776e75108f6c75ed5606882b3d0cc37e1cd4c575e052d1"
+      }
+    ],
+    "epoch_lock_sha256": "4f2940415559a95d0f0e06e2e8978f37714953100dccbf1a304afbc97d40f2b0",
+    "frames": 5538,
+    "flights": 11
+  }
+}

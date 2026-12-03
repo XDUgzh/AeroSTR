@@ -1,0 +1,3 @@
+relative_path,sha256,sample_count,run_command
+B2_External_3D_Diag/E09/E09_per_flight_or_block.csv,ad67957a91b0edf18c946cbd34ad5c7c6c16f40fb68921e77537766b011879eb,76,python -B batch2_b2_geometry_tables.py
+B2_External_3D_Diag/E09/E09_summary.csv,1ecc7cc0c77513b208cbd23aaabeb2e0a870c88e15e0c16bf4527b7bcd7953c8,8,python -B batch2_b2_geometry_tables.py

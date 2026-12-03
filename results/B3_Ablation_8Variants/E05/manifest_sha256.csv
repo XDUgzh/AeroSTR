@@ -1,0 +1,3 @@
+relative_path,sha256,sample_count,run_command
+B3_Ablation_8Variants/E05/E05_per_flight_or_block.csv,c98a60f6004fe83ee0aa7d5e5a0d8eb5f7e429779c42de1275c8bd2c06d6ffea,24,python -B batch2_b3.py
+B3_Ablation_8Variants/E05/E05_summary.csv,d2f98f4f1d233ebdfe118b1bf1902a4988e5002f7bec37cfe86003c2d002d3d9,8,python -B batch2_b3.py

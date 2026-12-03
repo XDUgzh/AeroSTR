@@ -1,0 +1,404 @@
+{
+  "total_frames": 62038,
+  "total_targets": 9991,
+  "backbone_frames": 24860,
+  "visual_targets": 111,
+  "sequences": [
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0000",
+      "site": "Kite_training/sunny",
+      "frames": 2205,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0000/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0000/002204",
+      "backbone_frames": 309
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0001",
+      "site": "Kite_training/sunny",
+      "frames": 2205,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0001/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0001/002204",
+      "backbone_frames": 284
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0002",
+      "site": "Kite_training/sunny",
+      "frames": 2202,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0002/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0002/002201",
+      "backbone_frames": 297
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0003",
+      "site": "Kite_training/sunny",
+      "frames": 2205,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0003/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0003/002204",
+      "backbone_frames": 325
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0004",
+      "site": "Kite_training/sunny",
+      "frames": 2232,
+      "targets": 90,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0004/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0004/002231",
+      "backbone_frames": 297
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0005",
+      "site": "Kite_training/sunny",
+      "frames": 2206,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0005/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0005/002205",
+      "backbone_frames": 301
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0006",
+      "site": "Kite_training/sunny",
+      "frames": 2206,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0006/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0006/002205",
+      "backbone_frames": 310
+    },
+    {
+      "dataset": "MidAir",
+      "sequence": "Kite_training/sunny/trajectory_0007",
+      "site": "Kite_training/sunny",
+      "frames": 2204,
+      "targets": 89,
+      "first_id": "MidAir/Kite_training/sunny/trajectory_0007/000000",
+      "last_id": "MidAir/Kite_training/sunny/trajectory_0007/002203",
+      "backbone_frames": 294
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "AbandonedFactory/Data_easy/P002",
+      "site": "AbandonedFactory",
+      "frames": 698,
+      "targets": 70,
+      "first_id": "TartanAir/AbandonedFactory/Data_easy/P002/000000",
+      "last_id": "TartanAir/AbandonedFactory/Data_easy/P002/000697",
+      "backbone_frames": 210
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "AbandonedFactory/Data_easy/P003",
+      "site": "AbandonedFactory",
+      "frames": 1009,
+      "targets": 101,
+      "first_id": "TartanAir/AbandonedFactory/Data_easy/P003/000000",
+      "last_id": "TartanAir/AbandonedFactory/Data_easy/P003/001008",
+      "backbone_frames": 306
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "AbandonedFactory/Data_easy/P006",
+      "site": "AbandonedFactory",
+      "frames": 1001,
+      "targets": 101,
+      "first_id": "TartanAir/AbandonedFactory/Data_easy/P006/000000",
+      "last_id": "TartanAir/AbandonedFactory/Data_easy/P006/001000",
+      "backbone_frames": 327
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "CastleFortress/Data_easy/P002",
+      "site": "CastleFortress",
+      "frames": 2073,
+      "targets": 208,
+      "first_id": "TartanAir/CastleFortress/Data_easy/P002/000000",
+      "last_id": "TartanAir/CastleFortress/Data_easy/P002/002072",
+      "backbone_frames": 693
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "CastleFortress/Data_easy/P003",
+      "site": "CastleFortress",
+      "frames": 1608,
+      "targets": 161,
+      "first_id": "TartanAir/CastleFortress/Data_easy/P003/000000",
+      "last_id": "TartanAir/CastleFortress/Data_easy/P003/001607",
+      "backbone_frames": 513
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "CastleFortress/Data_easy/P006",
+      "site": "CastleFortress",
+      "frames": 2946,
+      "targets": 295,
+      "first_id": "TartanAir/CastleFortress/Data_easy/P006/000000",
+      "last_id": "TartanAir/CastleFortress/Data_easy/P006/002945",
+      "backbone_frames": 929
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "Gascola/Data_easy/P002",
+      "site": "Gascola",
+      "frames": 1960,
+      "targets": 196,
+      "first_id": "TartanAir/Gascola/Data_easy/P002/000000",
+      "last_id": "TartanAir/Gascola/Data_easy/P002/001959",
+      "backbone_frames": 576
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "Gascola/Data_easy/P003",
+      "site": "Gascola",
+      "frames": 1824,
+      "targets": 183,
+      "first_id": "TartanAir/Gascola/Data_easy/P003/000000",
+      "last_id": "TartanAir/Gascola/Data_easy/P003/001823",
+      "backbone_frames": 568
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "Gascola/Data_easy/P006",
+      "site": "Gascola",
+      "frames": 2892,
+      "targets": 290,
+      "first_id": "TartanAir/Gascola/Data_easy/P006/000000",
+      "last_id": "TartanAir/Gascola/Data_easy/P006/002891",
+      "backbone_frames": 916
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModernCityDowntown/Data_easy/P002",
+      "site": "ModernCityDowntown",
+      "frames": 943,
+      "targets": 95,
+      "first_id": "TartanAir/ModernCityDowntown/Data_easy/P002/000000",
+      "last_id": "TartanAir/ModernCityDowntown/Data_easy/P002/000942",
+      "backbone_frames": 281
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModernCityDowntown/Data_easy/P003",
+      "site": "ModernCityDowntown",
+      "frames": 786,
+      "targets": 79,
+      "first_id": "TartanAir/ModernCityDowntown/Data_easy/P003/000000",
+      "last_id": "TartanAir/ModernCityDowntown/Data_easy/P003/000785",
+      "backbone_frames": 229
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModernCityDowntown/Data_easy/P006",
+      "site": "ModernCityDowntown",
+      "frames": 2021,
+      "targets": 203,
+      "first_id": "TartanAir/ModernCityDowntown/Data_easy/P006/000000",
+      "last_id": "TartanAir/ModernCityDowntown/Data_easy/P006/002020",
+      "backbone_frames": 623
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModularNeighborhood/Data_easy/P002",
+      "site": "ModularNeighborhood",
+      "frames": 2581,
+      "targets": 259,
+      "first_id": "TartanAir/ModularNeighborhood/Data_easy/P002/000000",
+      "last_id": "TartanAir/ModularNeighborhood/Data_easy/P002/002580",
+      "backbone_frames": 809
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModularNeighborhood/Data_easy/P003",
+      "site": "ModularNeighborhood",
+      "frames": 2690,
+      "targets": 269,
+      "first_id": "TartanAir/ModularNeighborhood/Data_easy/P003/000000",
+      "last_id": "TartanAir/ModularNeighborhood/Data_easy/P003/002689",
+      "backbone_frames": 826
+    },
+    {
+      "dataset": "TartanAir",
+      "sequence": "ModularNeighborhood/Data_easy/P006",
+      "site": "ModularNeighborhood",
+      "frames": 4020,
+      "targets": 402,
+      "first_id": "TartanAir/ModularNeighborhood/Data_easy/P006/000000",
+      "last_id": "TartanAir/ModularNeighborhood/Data_easy/P006/004019",
+      "backbone_frames": 1293
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMtown01",
+      "site": "AMtown",
+      "frames": 2589,
+      "targets": 985,
+      "first_id": "UAVScenes/AMtown01/1658137057.641204937",
+      "last_id": "UAVScenes/AMtown01/1658138351.586199817",
+      "backbone_frames": 2300
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMtown02",
+      "site": "AMtown",
+      "frames": 1380,
+      "targets": 518,
+      "first_id": "UAVScenes/AMtown02/1658132926.098563936",
+      "last_id": "UAVScenes/AMtown02/1658133615.569824211",
+      "backbone_frames": 1259
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMtown03",
+      "site": "AMtown",
+      "frames": 1120,
+      "targets": 421,
+      "first_id": "UAVScenes/AMtown03/1658131847.149322787",
+      "last_id": "UAVScenes/AMtown03/1658132406.625751954",
+      "backbone_frames": 941
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMvalley01",
+      "site": "AMvalley",
+      "frames": 2260,
+      "targets": 846,
+      "first_id": "UAVScenes/AMvalley01/1658228265.963089054",
+      "last_id": "UAVScenes/AMvalley01/1658229406.813389023",
+      "backbone_frames": 1944
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMvalley02",
+      "site": "AMvalley",
+      "frames": 1266,
+      "targets": 477,
+      "first_id": "UAVScenes/AMvalley02/1658230521.005628312",
+      "last_id": "UAVScenes/AMvalley02/1658231161.578809648",
+      "backbone_frames": 1103
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "AMvalley03",
+      "site": "AMvalley",
+      "frames": 961,
+      "targets": 359,
+      "first_id": "UAVScenes/AMvalley03/1658229736.063320980",
+      "last_id": "UAVScenes/AMvalley03/1658230221.543912550",
+      "backbone_frames": 837
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "HKairport01",
+      "site": "HKairport",
+      "frames": 1440,
+      "targets": 563,
+      "first_id": "UAVScenes/HKairport01/1671606440.199954033",
+      "last_id": "UAVScenes/HKairport01/1671607159.699963808",
+      "backbone_frames": 1190
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "HKairport02",
+      "site": "HKairport",
+      "frames": 786,
+      "targets": 313,
+      "first_id": "UAVScenes/HKairport02/1671609941.899971008",
+      "last_id": "UAVScenes/HKairport02/1671610337.099884033",
+      "backbone_frames": 687
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "HKisland01",
+      "site": "HKisland",
+      "frames": 1317,
+      "targets": 516,
+      "first_id": "UAVScenes/HKisland01/1669703493.099897146",
+      "last_id": "UAVScenes/HKisland01/1669704183.799975872",
+      "backbone_frames": 1153
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "HKisland02",
+      "site": "HKisland",
+      "frames": 775,
+      "targets": 302,
+      "first_id": "UAVScenes/HKisland02/1669702030.399896145",
+      "last_id": "UAVScenes/HKisland02/1669702439.999782801",
+      "backbone_frames": 636
+    },
+    {
+      "dataset": "UAVScenes",
+      "sequence": "HKisland03",
+      "site": "HKisland",
+      "frames": 599,
+      "targets": 238,
+      "first_id": "UAVScenes/HKisland03/1669702597.499845982",
+      "last_id": "UAVScenes/HKisland03/1669702917.399983168",
+      "backbone_frames": 466
+    },
+    {
+      "dataset": "UseGeo",
+      "sequence": "Dataset-1",
+      "site": "Dataset-1",
+      "frames": 224,
+      "targets": 224,
+      "first_id": "UseGeo/Dataset-1/2021-04-23_13-17-12_S2223314_DxO",
+      "last_id": "UseGeo/Dataset-1/2021-04-23_13-39-53_S2223314_DxO",
+      "backbone_frames": 224
+    },
+    {
+      "dataset": "UseGeo",
+      "sequence": "Dataset-2",
+      "site": "Dataset-2",
+      "frames": 327,
+      "targets": 327,
+      "first_id": "UseGeo/Dataset-2/2021-04-23_12-02-32_S2223314_DxO",
+      "last_id": "UseGeo/Dataset-2/2021-04-23_12-45-48_S2223314_DxO",
+      "backbone_frames": 327
+    },
+    {
+      "dataset": "UseGeo",
+      "sequence": "Dataset-3",
+      "site": "Dataset-3",
+      "frames": 277,
+      "targets": 277,
+      "first_id": "UseGeo/Dataset-3/2021-04-23_10-50-17_S2223314_DxO",
+      "last_id": "UseGeo/Dataset-3/2021-04-23_11-33-45_S2223314_DxO",
+      "backbone_frames": 277
+    }
+  ],
+  "source_selection_stage": "formal_frozen_after_UniDepthV2",
+  "source_candidate_entries": 509513,
+  "by_dataset": {
+    "UAVScenes": {
+      "frames": 14493,
+      "targets": 5538,
+      "backbone_frames": 12516
+    },
+    "UseGeo": {
+      "frames": 828,
+      "targets": 828,
+      "backbone_frames": 828
+    },
+    "MidAir": {
+      "frames": 17665,
+      "targets": 713,
+      "backbone_frames": 2417
+    },
+    "TartanAir": {
+      "frames": 29052,
+      "targets": 2912,
+      "backbone_frames": 9099
+    }
+  },
+  "source_selection_config_sha256": "1e6421b71688d6b70a38435c34a39b5dfa69488b8206078a74147718bc6a092c",
+  "noK_cache_manifest": "experiments/manifests/backbone_cache_noK_20261110.jsonl"
+}

@@ -1,0 +1,126 @@
+{
+  "protocol": "leave-one-UAV-site-out, highest-index remaining sequence per site for validation",
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "perturbation_seeds": [
+    101,
+    211,
+    307
+  ],
+  "folds": {
+    "holdout_AMtown": {
+      "train_sequences": [
+        "AMvalley01",
+        "AMvalley02",
+        "HKairport01",
+        "HKisland01",
+        "HKisland02"
+      ],
+      "val_sequences": [
+        "AMvalley03",
+        "HKairport02",
+        "HKisland03"
+      ],
+      "test_sequences": [
+        "AMtown01",
+        "AMtown02",
+        "AMtown03"
+      ],
+      "train_targets": 2704,
+      "val_targets": 910,
+      "test_targets": 1924
+    },
+    "holdout_AMvalley": {
+      "train_sequences": [
+        "AMtown01",
+        "AMtown02",
+        "HKairport01",
+        "HKisland01",
+        "HKisland02"
+      ],
+      "val_sequences": [
+        "AMtown03",
+        "HKairport02",
+        "HKisland03"
+      ],
+      "test_sequences": [
+        "AMvalley01",
+        "AMvalley02",
+        "AMvalley03"
+      ],
+      "train_targets": 2884,
+      "val_targets": 972,
+      "test_targets": 1682
+    },
+    "holdout_HKairport": {
+      "train_sequences": [
+        "AMtown01",
+        "AMtown02",
+        "AMvalley01",
+        "AMvalley02",
+        "HKisland01",
+        "HKisland02"
+      ],
+      "val_sequences": [
+        "AMtown03",
+        "AMvalley03",
+        "HKisland03"
+      ],
+      "test_sequences": [
+        "HKairport01",
+        "HKairport02"
+      ],
+      "train_targets": 3644,
+      "val_targets": 1018,
+      "test_targets": 876
+    },
+    "holdout_HKisland": {
+      "train_sequences": [
+        "AMtown01",
+        "AMtown02",
+        "AMvalley01",
+        "AMvalley02",
+        "HKairport01"
+      ],
+      "val_sequences": [
+        "AMtown03",
+        "AMvalley03",
+        "HKairport02"
+      ],
+      "test_sequences": [
+        "HKisland01",
+        "HKisland02",
+        "HKisland03"
+      ],
+      "train_targets": 3389,
+      "val_targets": 1093,
+      "test_targets": 1056
+    }
+  },
+  "external_test_datasets": [
+    "UseGeo",
+    "MidAir",
+    "TartanAir"
+  ],
+  "final_train_pool": {
+    "dataset": "UAVScenes",
+    "sequences": [
+      "AMtown01",
+      "AMtown02",
+      "AMtown03",
+      "AMvalley01",
+      "AMvalley02",
+      "AMvalley03",
+      "HKairport01",
+      "HKairport02",
+      "HKisland01",
+      "HKisland02",
+      "HKisland03"
+    ],
+    "targets": 5538,
+    "epoch_selection": "use cross-validation only before fitting final external-domain model"
+  }
+}

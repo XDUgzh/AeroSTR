@@ -1,0 +1,3 @@
+relative_path,sha256,sample_count,run_command
+C1_Supervision/E17/E17_per_flight_or_block.csv,94ad7fc3590351a51b345b72e7b54c2ee61488a06603ce906c49a2690a72ed99,12,python -B batch2_c1.py
+C1_Supervision/E17/E17_summary.csv,d31ea736b8439c72ab19cfa5704178ee3f5b6d5497fad6144b853859f0dbb123,4,python -B batch2_c1.py

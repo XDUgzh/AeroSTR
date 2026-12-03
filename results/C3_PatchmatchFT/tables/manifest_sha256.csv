@@ -1,0 +1,3 @@
+relative_path,sha256,sample_count,run_command
+C3_PatchmatchFT/tables/PatchmatchFT_per_flight_or_block.csv,9d922aef016db33f626cc3472f037fe64e039ceebafb743d0669443773efa093,11,python -B batch2_baselines.py C3
+C3_PatchmatchFT/tables/PatchmatchFT_summary.csv,b8419d029525248a7f6991db7cb4983c30f4a86a3eb7ec22b2244e712d4b9019,5,python -B batch2_baselines.py C3
